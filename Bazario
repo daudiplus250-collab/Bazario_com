@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bazirio — Smart Dropshipping</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #0f172a;
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 60px 20px;
+    }
+    h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 15px 30px;
+      background: #22c55e;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+    section {
+      padding: 40px 20px;
+      background: #020617;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Bazirio</h1>
+  <p>Safe & Smart Dropshipping Platform</p>
+  <a class="btn" href="#">App Coming Soon</a>
+</header>
+
+<section>
+  <h2>Why Bazirio?</h2>
+  <p>✔ Verified Suppliers</p>
+  <p>✔ Secure Payments</p>
+  <p>✔ Africa-focused Dropshipping</p>
+</section>
+
+</body>
+</html>
